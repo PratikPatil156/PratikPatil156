@@ -79,74 +79,17 @@ I am an **AI Engineer & Full-Stack Developer** passionate about building **Agent
 
 ## 💼 Professional Experience
 
-<table>
-  <tr>
-    <td>
-      <div align="left">
-        <a href="#experience">
-          <img src="https://img.shields.io/badge/Sep%202025%20–%20Jul%202026-00D2FF?style=for-the-badge&logo=googlecalendar&logoColor=black" alt="Duration" />
-        </a>
-        <br />
-        <h3>🏢 Star Softech &nbsp;|&nbsp; <span style="color:#00D2FF">Junior Software Intern</span></h3>
-        <p>📍 <i>Hubli, Karnataka, India</i></p>
-        
-  <ul>
-    <li>🚀 <b>Frontend Engineering:</b> Developed responsive and reusable UI components using <b>React.js</b>, <b>JavaScript (ES6+)</b>, <b>HTML5</b>, and <b>Tailwind CSS</b> for the <i>Aanchal Jewellery</i> web application.</li>
-    <li>⚡ <b>Backend & REST APIs:</b> <b>Developed and integrated REST APIs</b> using <b>FastAPI</b> for seamless asynchronous frontend-backend communication, managed database models and operations using <b>MySQL</b>, and collaborated efficiently with version control via <b>Git</b>.</li>
-    <li>🧪 <b>Testing & Reliability:</b> Conducted thorough testing across development builds to identify bugs, profile bottlenecks, and optimize system performance, delivering a more stable and dependable product.</li>
-  </ul>
-        
-  <p>
-    <b>Core Tech:</b> 
-    <code>FastAPI</code> • <code>React.js</code> • <code>Python</code> • <code>MySQL</code> • <code>Tailwind CSS</code> • <code>REST APIs</code> • <code>Git</code>
-  </p>
-      </div>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/experience-3d.svg" width="100%" alt="Professional Experience - Star Softech 3D Card" />
+</div>
 
 ---
 
 ## 🎓 Education & Credentials
 
-<table>
-  <tr>
-    <td width="55%" valign="top">
-      <img src="https://img.shields.io/badge/2022%20–%202026-7928CA?style=for-the-badge&logo=academia&logoColor=white" alt="B.Tech Duration" />
-      <h3>🏛️ D.Y. Patil Agriculture & Technical University, Talsande, Kolhapur</h3>
-      <p><b>Bachelor of Technology in Computer Science and Engineering</b></p>
-      <p>📍 <i>Maharashtra, India</i></p>
-      <p><b>CGPA:</b> 7.8</p>
-      <hr />
-      <p><b>🏫 Prior Academics:</b></p>
-      <ul>
-        <li><b>HSC (Class XII):</b> V.N.M. Science College, Sangli &nbsp;•&nbsp; <b>63.50%</b> (2022)</li>
-        <li><b>SSC (Class X):</b> K.N.P.V. Bhavaninagar, Sangli &nbsp;•&nbsp; <b>75.60%</b> (2020)</li>
-      </ul>
-    </td>
-    <td width="45%" valign="top">
-      <img src="https://img.shields.io/badge/Verified-Certifications-00C49F?style=for-the-badge&logo=shield&logoColor=white" alt="Certifications" />
-      <br /><br />
-      <h4>🏆 Certifications & Training</h4>
-      <ul>
-        <li>
-          <b>Artificial Intelligence Program</b> &nbsp;•&nbsp; <b>SmartBridge</b><br />
-          <sub>Completed industry-oriented training in Artificial Intelligence, covering fundamental concepts, practical applications, and real-world use cases.</sub>
-        </li>
-        <br />
-        <li>
-          <b>Applied Data Science Program</b> &nbsp;•&nbsp; <b>SmartBridge</b><br />
-          <sub>Developed practical skills in Python-based data preprocessing, Exploratory Data Analysis (EDA), data visualization, and predictive modeling.</sub>
-        </li>
-        <br />
-        <li>
-          <b>Data Analytics Job Simulation</b> &nbsp;•&nbsp; <b>Deloitte</b><br />
-          <sub>Practical experience in real-world business data analytics, visualization, and strategic problem-solving.</sub>
-        </li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/education-3d.svg" width="100%" alt="Education and Certifications - 3D Cards" />
+</div>
 
 ---
 
@@ -162,8 +105,11 @@ I am an **AI Engineer & Full-Stack Developer** passionate about building **Agent
   <a href="https://github.com/PratikPatil156" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="https://pratikpatil156.github.io/PratikPatil156/" target="_blank">
+    <img src="https://img.shields.io/badge/3D_Interactive_Portfolio-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="3D Interactive Portfolio" />
+  </a>
 </p>
 
 <div align="center">
-  <sub>⭐ Designed with ❤️ by Pratik Patil • Feel free to fork and explore my repositories!</sub>
+  <img src="./assets/footer-3d.svg" width="100%" alt="Pratik Patil - 3D Animated Footer" />
 </div>

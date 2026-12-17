@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 285" width="100%" height="100%">
+  <defs>
+    <linearGradient id="eduBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F5F3FF" />
+    </linearGradient>
+    <linearGradient id="certBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#ECFDF5" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- LEFT 3D CARD: EDUCATION -->
+  <g transform="translate(0, 0)">
+    <rect x="8" y="10" width="446" height="266" rx="16" fill="#7C3AED" fill-opacity="0.20" />
+    <rect x="4" y="6" width="446" height="266" rx="16" fill="#CBD5E1" fill-opacity="0.45" />
+    <rect x="1" y="1" width="446" height="266" rx="16" fill="url(#eduBg)" stroke="#DDD6FE" stroke-width="1.3" />
+
+    <!-- 3D Duration Pill -->
+    <rect x="24" y="25" width="108" height="24" rx="6" fill="#4C1D95" />
+    <rect x="24" y="22" width="108" height="24" rx="6" fill="#7C3AED" />
+    <text x="78" y="38" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FFFFFF">2022 – 2026</text>
+
+    <!-- University Name -->
+    <text x="24" y="74" class="sans" font-size="15.5" font-weight="800" fill="#0F172A">D.Y. Patil Agriculture &amp; Technical</text>
+    <text x="24" y="94" class="sans" font-size="15.5" font-weight="800" fill="#0F172A">University, Talsande, Kolhapur</text>
+
+    <text x="24" y="120" class="sans" font-size="12.5" font-weight="600" fill="#4338CA">Bachelor of Technology in Computer Science &amp; Engineering</text>
+    <text x="24" y="140" class="sans" font-size="12" fill="#475569">Maharashtra, India</text>
+
+    <!-- Simple CGPA Box -->
+    <rect x="24" y="152" width="102" height="26" rx="6" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1" />
+    <text x="75" y="169" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#0F172A">CGPA: 7.8</text>
+
+    <line x1="24" y1="190" x2="424" y2="190" stroke="#E2E8F0" stroke-width="1" />
+
+    <!-- Prior Academics -->
+    <text x="24" y="210" class="mono" font-size="11" font-weight="700" fill="#64748B">PRIOR ACADEMICS</text>
+    <text x="24" y="232" class="sans" font-size="12" fill="#1E293B">
+      <tspan font-weight="700">HSC (XII):</tspan> V.N.M. Science College, Sangli • <tspan font-weight="700">63.50%</tspan> (2022)
+    </text>
+    <text x="24" y="252" class="sans" font-size="12" fill="#1E293B">
+      <tspan font-weight="700">SSC (X):</tspan> K.N.P.V. Bhavaninagar, Sangli • <tspan font-weight="700">75.60%</tspan> (2020)
+    </text>
+  </g>
+
+  <!-- RIGHT 3D CARD: CERTIFICATIONS & TRAINING -->
+  <g transform="translate(462, 0)">
+    <rect x="8" y="10" width="424" height="266" rx="16" fill="#059669" fill-opacity="0.20" />
+    <rect x="4" y="6" width="424" height="266" rx="16" fill="#CBD5E1" fill-opacity="0.45" />
+    <rect x="1" y="1" width="424" height="266" rx="16" fill="url(#certBg)" stroke="#A7F3D0" stroke-width="1.3" />
+
+    <!-- 3D Verified Pill -->
+    <rect x="22" y="25" width="184" height="24" rx="6" fill="#065F46" />
+    <rect x="22" y="22" width="184" height="24" rx="6" fill="#059669" />
+    <text x="114" y="38" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#FFFFFF">CERTIFICATIONS &amp; TRAINING</text>
+
+    <!-- Cert 1 -->
+    <g transform="translate(22, 62)">
+      <rect x="2" y="2" width="380" height="58" rx="8" fill="#0284C7" fill-opacity="0.10" />
+      <rect x="0" y="0" width="380" height="58" rx="8" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1" />
+      <text x="12" y="18" class="sans" font-size="12.5" font-weight="700" fill="#0F172A">Artificial Intelligence Program • <tspan fill="#0369A1">SmartBridge</tspan></text>
+      <text x="12" y="34" class="sans" font-size="10.5" fill="#475569">Completed industry-oriented training in AI, covering</text>
+      <text x="12" y="48" class="sans" font-size="10.5" fill="#475569">fundamental concepts, practical apps &amp; real-world use cases.</text>
+    </g>
+
+    <!-- Cert 2 -->
+    <g transform="translate(22, 130)">
+      <rect x="2" y="2" width="380" height="58" rx="8" fill="#059669" fill-opacity="0.10" />
+      <rect x="0" y="0" width="380" height="58" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1" />
+      <text x="12" y="18" class="sans" font-size="12.5" font-weight="700" fill="#0F172A">Applied Data Science Program • <tspan fill="#047857">SmartBridge</tspan></text>
+      <text x="12" y="34" class="sans" font-size="10.5" fill="#475569">Practical skills in Python preprocessing, Exploratory Data</text>
+      <text x="12" y="48" class="sans" font-size="10.5" fill="#475569">Analysis (EDA), visualization &amp; predictive modeling.</text>
+    </g>
+
+    <!-- Cert 3 -->
+    <g transform="translate(22, 198)">
+      <rect x="2" y="2" width="380" height="54" rx="8" fill="#7C3AED" fill-opacity="0.10" />
+      <rect x="0" y="0" width="380" height="54" rx="8" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1" />
+      <text x="12" y="18" class="sans" font-size="12.5" font-weight="700" fill="#0F172A">Data Analytics Job Simulation • <tspan fill="#6D28D9">Deloitte</tspan></text>
+      <text x="12" y="35" class="sans" font-size="10.5" fill="#475569">Real-world business data analytics, visualization &amp; problem-solving.</text>
+    </g>
+  </g>
+</svg>
