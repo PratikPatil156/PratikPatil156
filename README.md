@@ -1,18 +1,13 @@
 <div align="center">
 
-# Hi there, I'm <span style="color:#00D2FF">Pratik Patil</span> 👋
+<img src="./assets/hero-banner.svg" width="100%" alt="Pratik Patil - AI Engineer & Full-Stack Developer" />
+
+<br /><br />
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D2FF&center=true&vCenter=true&width=650&lines=AI+Engineer+%26+Agentic+Systems+Developer;Full-Stack+Python+Developer+(FastAPI+%2B+React);Building+Scalable+RAG+%26+Multi-Agent+Workflows;LangGraph+%7C+LangChain+%7C+Groq+%7C+ChromaDB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0284C7&center=true&vCenter=true&width=650&lines=AI+Engineer+%26+Agentic+Systems+Developer;Full-Stack+Python+Developer+(FastAPI+%2B+React);Building+Scalable+RAG+%26+Multi-Agent+Workflows;LangGraph+%7C+LangChain+%7C+Groq+%7C+MCP" alt="Typing SVG" />
   </a>
-</p>
-
-<p align="center">
-  <a href="mailto:pratikarjunpatil2863@gmail.com"><img src="https://img.shields.io/badge/Email-pratikarjunpatil2863%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/pratik-patil-p5656"><img src="https://img.shields.io/badge/LinkedIn-Pratik%20Patil-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/PratikPatil156"><img src="https://img.shields.io/badge/GitHub-PratikPatil156-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <img src="https://komarev.com/ghpvc/?username=PratikPatil156&label=Profile%20Views&color=00D2FF&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -39,6 +34,7 @@ I am an **AI Engineer & Full-Stack Developer** passionate about building **Agent
 <p>
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/MCP-0284C7?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
   <img src="https://img.shields.io/badge/Groq_API-F05A28?style=for-the-badge&logo=groq&logoColor=white" alt="Groq" />
   <img src="https://img.shields.io/badge/ChromaDB-FF6600?style=for-the-badge&logo=databricks&logoColor=white" alt="ChromaDB" />
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
