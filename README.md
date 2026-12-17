@@ -80,7 +80,7 @@ I am an **AI Engineer & Full-Stack Developer** passionate about building **Agent
 ## 💼 Professional Experience
 
 <div align="center">
-  <img src="./assets/experience-3d.svg" width="100%" alt="Professional Experience - Star Softech 3D Card" />
+  <img src="./assets/experience-card-3d.svg" width="100%" alt="Professional Experience - Star Softech 3D Card" />
 </div>
 
 ---
