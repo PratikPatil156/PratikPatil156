@@ -134,12 +134,12 @@ I am an **AI Engineer & Full-Stack Developer** passionate about building **Agent
       <h4>🏆 Certifications & Training</h4>
       <ul>
         <li>
-          <b>Artificial Intelligence Program</b> &nbsp;•&nbsp; <b>SmartInternz</b><br />
+          <b>Artificial Intelligence Program</b> &nbsp;•&nbsp; <b>SmartBridge</b><br />
           <sub>Completed industry-oriented training in Artificial Intelligence, covering fundamental concepts, practical applications, and real-world use cases.</sub>
         </li>
         <br />
         <li>
-          <b>Applied Data Science Program</b> &nbsp;•&nbsp; <b>SmartInternz</b><br />
+          <b>Applied Data Science Program</b> &nbsp;•&nbsp; <b>SmartBridge</b><br />
           <sub>Developed practical skills in Python-based data preprocessing, Exploratory Data Analysis (EDA), data visualization, and predictive modeling.</sub>
         </li>
         <br />
