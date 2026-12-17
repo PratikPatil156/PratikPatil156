@@ -108,5 +108,5 @@ I am an **AI Engineer & Full-Stack Developer** passionate about building **Agent
 </p>
 
 <div align="center">
-  <img src="./assets/footer-3d.svg" width="100%" alt="Pratik Patil - 3D Animated Footer" />
+  <sub>⭐ Designed with ❤️ by Pratik Patil • Feel free to fork and explore my repositories!</sub>
 </div>
