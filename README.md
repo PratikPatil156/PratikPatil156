@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" width="100%" alt="Pratik Patil - AI Engineer & Full-Stack Developer" />
+<img src="./assets/hero-3d.svg" width="100%" alt="Pratik Patil - AI Engineer & Full-Stack Developer" />
 
 <br /><br />
 
