@@ -105,9 +105,6 @@ I am an **AI Engineer & Full-Stack Developer** passionate about building **Agent
   <a href="https://github.com/PratikPatil156" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://pratikpatil156.github.io/PratikPatil156/" target="_blank">
-    <img src="https://img.shields.io/badge/3D_Interactive_Portfolio-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="3D Interactive Portfolio" />
-  </a>
 </p>
 
 <div align="center">
